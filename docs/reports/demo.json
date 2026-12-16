@@ -1,0 +1,1951 @@
+{
+ "schema_version": 4,
+ "profile": "local",
+ "inputs": {
+  "auth": "1fdd88215be716df06d494edd75392abb375cac2b05b4ce823a40d534e459c93",
+  "labels": "24914f3d6f577acb3187eb9687d6bb9049350063c82948887f9f94036925814e",
+  "proc": "572472a44d127b39bf5b7b4d725e73653cb5b2714d19ac7651750d37de9beaf9",
+  "dns": "041eacd835cca5ebea48cb81b06ef61b953c41b90cbc17af0b9069df8f4c66b6",
+  "flows": "f0f0bf2c182ee2ee79b990be1906fd11c121f13ff74fa78280f547e30d8478b1"
+ },
+ "timestamp_format": "relative_seconds",
+ "formats": {},
+ "null_values": [
+  "?",
+  ""
+ ],
+ "timezone": null,
+ "flow_time": "start",
+ "first": 4,
+ "last": 863959,
+ "auth": {
+  "accepted": 110546,
+  "rejected": {},
+  "examples": [],
+  "input_schema": {
+   "header": false,
+   "delimiter": ",",
+   "columns": {
+    "time": 1,
+    "source_account": 2,
+    "destination_account": 3,
+    "source_host": 4,
+    "destination_host": 5,
+    "authentication_type": 6,
+    "logon_type": 7,
+    "orientation": 8,
+    "result": 9
+   },
+   "extra": [],
+   "features": [],
+   "problems": [],
+   "timestamp_format": "relative_seconds"
+  },
+  "numeric_fields": {}
+ },
+ "labels": {
+  "accepted": 141,
+  "rejected": {},
+  "examples": [],
+  "input_schema": {
+   "header": false,
+   "delimiter": ",",
+   "columns": {
+    "time": 1,
+    "source_account": 2,
+    "source_host": 3,
+    "destination_host": 4
+   },
+   "extra": [],
+   "features": [],
+   "problems": [],
+   "timestamp_format": "relative_seconds"
+  },
+  "numeric_fields": {}
+ },
+ "unique_label_keys": 141,
+ "telemetry": {
+  "proc": {
+   "accepted": 114927,
+   "rejected": {},
+   "examples": [],
+   "input_schema": {
+    "header": false,
+    "delimiter": ",",
+    "columns": {
+     "time": 1,
+     "account": 2,
+     "host": 3,
+     "process": 4,
+     "action": 5
+    },
+    "extra": [],
+    "features": [],
+    "problems": [],
+    "timestamp_format": "relative_seconds"
+   },
+   "numeric_fields": {}
+  },
+  "dns": {
+   "accepted": 25590,
+   "rejected": {},
+   "examples": [],
+   "input_schema": {
+    "header": false,
+    "delimiter": ",",
+    "columns": {
+     "time": 1,
+     "source_host": 2,
+     "destination_host": 3
+    },
+    "extra": [],
+    "features": [],
+    "problems": [],
+    "timestamp_format": "relative_seconds"
+   },
+   "numeric_fields": {}
+  },
+  "flows": {
+   "accepted": 25234,
+   "rejected": {},
+   "examples": [],
+   "input_schema": {
+    "header": false,
+    "delimiter": ",",
+    "columns": {
+     "time": 1,
+     "duration": 2,
+     "source_host": 3,
+     "source_port": 4,
+     "destination_host": 5,
+     "destination_port": 6,
+     "protocol": 7,
+     "packets": 8,
+     "bytes": 9
+    },
+    "extra": [],
+    "features": [],
+    "problems": [],
+    "timestamp_format": "relative_seconds"
+   },
+   "numeric_fields": {}
+  }
+ },
+ "run_id": "896b785919354797bdcd456403396f70",
+ "input_snapshot": "42041fd4864acbcd908d0927e08ac51439f6227b008f55bfb6511efb9ce4be9c",
+ "status": "scored",
+ "evaluation_version": 4,
+ "files": {
+  "auth": "auth.txt.gz",
+  "labels": "redteam.txt.gz",
+  "proc": "proc.txt.gz",
+  "dns": "dns.txt.gz",
+  "flows": "flows.txt.gz"
+ },
+ "sha256": {
+  "auth": "1fdd88215be716df06d494edd75392abb375cac2b05b4ce823a40d534e459c93",
+  "labels": "24914f3d6f577acb3187eb9687d6bb9049350063c82948887f9f94036925814e",
+  "proc": "572472a44d127b39bf5b7b4d725e73653cb5b2714d19ac7651750d37de9beaf9",
+  "dns": "041eacd835cca5ebea48cb81b06ef61b953c41b90cbc17af0b9069df8f4c66b6",
+  "flows": "f0f0bf2c182ee2ee79b990be1906fd11c121f13ff74fa78280f547e30d8478b1"
+ },
+ "settings": {
+  "timestamp_format": "relative_seconds",
+  "formats": {},
+  "null_values": [
+   "?",
+   ""
+  ],
+  "seed": 2026,
+  "trees": 128,
+  "sample_size": 256,
+  "reservoir_size": 4096,
+  "budgets": [
+   10,
+   50,
+   100
+  ],
+  "profile": "standard",
+  "fusion_min_positives": 20,
+  "boosting_rounds": 40
+ },
+ "schedule": {
+  "origin": 4,
+  "fit_start": 86404,
+  "validation_start": 604804,
+  "test_start": 734404,
+  "test_end": null,
+  "default_lanl": false,
+  "fusion_start": null,
+  "fusion_second": null
+ },
+ "runtime": {
+  "snapshot_seconds": 1.2650231060033548,
+  "snapshot_bytes": 18243584,
+  "process_seconds": 19.12286454900459,
+  "auth_replay_seconds": 28.8565571729996,
+  "total_seconds": 49.24801933700655
+ },
+ "missing_telemetry": [],
+ "process_metrics": {
+  "fit": {
+   "count": 24757,
+   "nll": 1.7597833228251147,
+   "frequency_baseline_nll": 2.588325632248601,
+   "perplexity": 5.811178108322974,
+   "top1": 0.3910813103364705,
+   "oov": 0.001413741568041362
+  },
+  "validation": {
+   "count": 11674,
+   "nll": 1.7656313086926416,
+   "frequency_baseline_nll": 2.6267278080337313,
+   "perplexity": 5.845261357820628,
+   "top1": 0.390097652903889,
+   "oov": 0.0
+  },
+  "test": {
+   "count": 13021,
+   "nll": 1.7583518648143464,
+   "frequency_baseline_nll": 2.579244848289725,
+   "perplexity": 5.802865601789257,
+   "top1": 0.3995084862913755,
+   "oov": 0.0
+  }
+ },
+ "fit_events": 66094,
+ "authentication_numeric_features": [],
+ "sample_rows": 4096,
+ "matched_label_keys": 141,
+ "detectors": [
+  "behavior",
+  "fusion",
+  "graphsage",
+  "isolation_forest",
+  "priority",
+  "rarity"
+ ],
+ "model_versions": [
+  {
+   "cut": 345604,
+   "auth_rows": 4096,
+   "graph_pairs": 4096,
+   "graph_validation_loss": 0.11732772108544641
+  },
+  {
+   "cut": 475204,
+   "auth_rows": 4096,
+   "graph_pairs": 4096,
+   "graph_validation_loss": 0.11193863817931748
+  },
+  {
+   "cut": 604804,
+   "auth_rows": 4096,
+   "graph_pairs": 4096,
+   "graph_validation_loss": 0.15316087340319917,
+   "fusion_positive_windows": 53,
+   "fusion_unlabelled_windows": 4096
+  }
+ ],
+ "fusion_selected_rounds": 10,
+ "coverage": [
+  {
+   "phase": "test",
+   "detector": "behavior",
+   "budget": 10,
+   "recovered": 17,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.425,
+   "coverage_given_match": 0.425,
+   "macro_day_coverage": 0.4258241758241758,
+   "reference_windows": 36,
+   "recovered_windows": 16,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.216
+  },
+  {
+   "phase": "test",
+   "detector": "behavior",
+   "budget": 50,
+   "recovered": 30,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.75,
+   "coverage_given_match": 0.75,
+   "macro_day_coverage": 0.7417582417582418,
+   "reference_windows": 36,
+   "recovered_windows": 27,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.08
+  },
+  {
+   "phase": "test",
+   "detector": "behavior",
+   "budget": 100,
+   "recovered": 30,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.75,
+   "coverage_given_match": 0.75,
+   "macro_day_coverage": 0.7417582417582418,
+   "reference_windows": 36,
+   "recovered_windows": 27,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.16
+  },
+  {
+   "phase": "test",
+   "detector": "fusion",
+   "budget": 10,
+   "recovered": 21,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.525,
+   "coverage_given_match": 0.525,
+   "macro_day_coverage": 0.5686813186813187,
+   "reference_windows": 36,
+   "recovered_windows": 18,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.216
+  },
+  {
+   "phase": "test",
+   "detector": "fusion",
+   "budget": 50,
+   "recovered": 40,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "reference_windows": 36,
+   "recovered_windows": 36,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.08
+  },
+  {
+   "phase": "test",
+   "detector": "fusion",
+   "budget": 100,
+   "recovered": 40,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "reference_windows": 36,
+   "recovered_windows": 36,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.16
+  },
+  {
+   "phase": "test",
+   "detector": "graphsage",
+   "budget": 10,
+   "recovered": 10,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.25,
+   "coverage_given_match": 0.25,
+   "macro_day_coverage": 0.2582417582417582,
+   "reference_windows": 36,
+   "recovered_windows": 9,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.216
+  },
+  {
+   "phase": "test",
+   "detector": "graphsage",
+   "budget": 50,
+   "recovered": 15,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.375,
+   "coverage_given_match": 0.375,
+   "macro_day_coverage": 0.35439560439560436,
+   "reference_windows": 36,
+   "recovered_windows": 14,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.08
+  },
+  {
+   "phase": "test",
+   "detector": "graphsage",
+   "budget": 100,
+   "recovered": 21,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.525,
+   "coverage_given_match": 0.525,
+   "macro_day_coverage": 0.5027472527472527,
+   "reference_windows": 36,
+   "recovered_windows": 20,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.16
+  },
+  {
+   "phase": "test",
+   "detector": "isolation_forest",
+   "budget": 10,
+   "recovered": 17,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.425,
+   "coverage_given_match": 0.425,
+   "macro_day_coverage": 0.4258241758241758,
+   "reference_windows": 36,
+   "recovered_windows": 14,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.216
+  },
+  {
+   "phase": "test",
+   "detector": "isolation_forest",
+   "budget": 50,
+   "recovered": 18,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.45,
+   "coverage_given_match": 0.45,
+   "macro_day_coverage": 0.44505494505494503,
+   "reference_windows": 36,
+   "recovered_windows": 15,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.08
+  },
+  {
+   "phase": "test",
+   "detector": "isolation_forest",
+   "budget": 100,
+   "recovered": 19,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.475,
+   "coverage_given_match": 0.475,
+   "macro_day_coverage": 0.4807692307692308,
+   "reference_windows": 36,
+   "recovered_windows": 16,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.16
+  },
+  {
+   "phase": "test",
+   "detector": "priority",
+   "budget": 10,
+   "recovered": 18,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.45,
+   "coverage_given_match": 0.45,
+   "macro_day_coverage": 0.478021978021978,
+   "reference_windows": 36,
+   "recovered_windows": 15,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.216
+  },
+  {
+   "phase": "test",
+   "detector": "priority",
+   "budget": 50,
+   "recovered": 27,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.675,
+   "coverage_given_match": 0.675,
+   "macro_day_coverage": 0.6840659340659341,
+   "reference_windows": 36,
+   "recovered_windows": 24,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.08
+  },
+  {
+   "phase": "test",
+   "detector": "priority",
+   "budget": 100,
+   "recovered": 30,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.75,
+   "coverage_given_match": 0.75,
+   "macro_day_coverage": 0.7417582417582418,
+   "reference_windows": 36,
+   "recovered_windows": 27,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.16
+  },
+  {
+   "phase": "test",
+   "detector": "rarity",
+   "budget": 10,
+   "recovered": 12,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.3,
+   "coverage_given_match": 0.3,
+   "macro_day_coverage": 0.3131868131868132,
+   "reference_windows": 36,
+   "recovered_windows": 12,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.216
+  },
+  {
+   "phase": "test",
+   "detector": "rarity",
+   "budget": 50,
+   "recovered": 24,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.6,
+   "coverage_given_match": 0.6,
+   "macro_day_coverage": 0.6098901098901099,
+   "reference_windows": 36,
+   "recovered_windows": 21,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.08
+  },
+  {
+   "phase": "test",
+   "detector": "rarity",
+   "budget": 100,
+   "recovered": 29,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.725,
+   "coverage_given_match": 0.725,
+   "macro_day_coverage": 0.7225274725274725,
+   "reference_windows": 36,
+   "recovered_windows": 26,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.16
+  },
+  {
+   "phase": "validation",
+   "detector": "behavior",
+   "budget": 10,
+   "recovered": 15,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.5,
+   "coverage_given_match": 0.5,
+   "macro_day_coverage": 0.5,
+   "reference_windows": 29,
+   "recovered_windows": 15,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.213
+  },
+  {
+   "phase": "validation",
+   "detector": "behavior",
+   "budget": 50,
+   "recovered": 23,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.7666666666666667,
+   "coverage_given_match": 0.7666666666666667,
+   "macro_day_coverage": 0.7666666666666666,
+   "reference_windows": 29,
+   "recovered_windows": 22,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.063
+  },
+  {
+   "phase": "validation",
+   "detector": "behavior",
+   "budget": 100,
+   "recovered": 23,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.7666666666666667,
+   "coverage_given_match": 0.7666666666666667,
+   "macro_day_coverage": 0.7666666666666666,
+   "reference_windows": 29,
+   "recovered_windows": 22,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.125
+  },
+  {
+   "phase": "validation",
+   "detector": "fusion",
+   "budget": 10,
+   "recovered": 21,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.7,
+   "coverage_given_match": 0.7,
+   "macro_day_coverage": 0.7,
+   "reference_windows": 29,
+   "recovered_windows": 20,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.213
+  },
+  {
+   "phase": "validation",
+   "detector": "fusion",
+   "budget": 50,
+   "recovered": 30,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "reference_windows": 29,
+   "recovered_windows": 29,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.063
+  },
+  {
+   "phase": "validation",
+   "detector": "fusion",
+   "budget": 100,
+   "recovered": 30,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "reference_windows": 29,
+   "recovered_windows": 29,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.125
+  },
+  {
+   "phase": "validation",
+   "detector": "graphsage",
+   "budget": 10,
+   "recovered": 10,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.3333333333333333,
+   "coverage_given_match": 0.3333333333333333,
+   "macro_day_coverage": 0.3333333333333333,
+   "reference_windows": 29,
+   "recovered_windows": 10,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.213
+  },
+  {
+   "phase": "validation",
+   "detector": "graphsage",
+   "budget": 50,
+   "recovered": 14,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.4666666666666667,
+   "coverage_given_match": 0.4666666666666667,
+   "macro_day_coverage": 0.4666666666666667,
+   "reference_windows": 29,
+   "recovered_windows": 14,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.063
+  },
+  {
+   "phase": "validation",
+   "detector": "graphsage",
+   "budget": 100,
+   "recovered": 18,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.6,
+   "coverage_given_match": 0.6,
+   "macro_day_coverage": 0.6,
+   "reference_windows": 29,
+   "recovered_windows": 18,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.125
+  },
+  {
+   "phase": "validation",
+   "detector": "isolation_forest",
+   "budget": 10,
+   "recovered": 9,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.3,
+   "coverage_given_match": 0.3,
+   "macro_day_coverage": 0.30000000000000004,
+   "reference_windows": 29,
+   "recovered_windows": 9,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.213
+  },
+  {
+   "phase": "validation",
+   "detector": "isolation_forest",
+   "budget": 50,
+   "recovered": 15,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.5,
+   "coverage_given_match": 0.5,
+   "macro_day_coverage": 0.5,
+   "reference_windows": 29,
+   "recovered_windows": 15,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.063
+  },
+  {
+   "phase": "validation",
+   "detector": "isolation_forest",
+   "budget": 100,
+   "recovered": 16,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.5333333333333333,
+   "coverage_given_match": 0.5333333333333333,
+   "macro_day_coverage": 0.5333333333333333,
+   "reference_windows": 29,
+   "recovered_windows": 16,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.125
+  },
+  {
+   "phase": "validation",
+   "detector": "priority",
+   "budget": 10,
+   "recovered": 10,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.3333333333333333,
+   "coverage_given_match": 0.3333333333333333,
+   "macro_day_coverage": 0.3333333333333333,
+   "reference_windows": 29,
+   "recovered_windows": 10,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.213
+  },
+  {
+   "phase": "validation",
+   "detector": "priority",
+   "budget": 50,
+   "recovered": 22,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.7333333333333333,
+   "coverage_given_match": 0.7333333333333333,
+   "macro_day_coverage": 0.7333333333333334,
+   "reference_windows": 29,
+   "recovered_windows": 22,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.063
+  },
+  {
+   "phase": "validation",
+   "detector": "priority",
+   "budget": 100,
+   "recovered": 25,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8333333333333334,
+   "coverage_given_match": 0.8333333333333334,
+   "macro_day_coverage": 0.8333333333333333,
+   "reference_windows": 29,
+   "recovered_windows": 24,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.125
+  },
+  {
+   "phase": "validation",
+   "detector": "rarity",
+   "budget": 10,
+   "recovered": 14,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.4666666666666667,
+   "coverage_given_match": 0.4666666666666667,
+   "macro_day_coverage": 0.4666666666666667,
+   "reference_windows": 29,
+   "recovered_windows": 14,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.213
+  },
+  {
+   "phase": "validation",
+   "detector": "rarity",
+   "budget": 50,
+   "recovered": 17,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.5666666666666667,
+   "coverage_given_match": 0.5666666666666667,
+   "macro_day_coverage": 0.5666666666666667,
+   "reference_windows": 29,
+   "recovered_windows": 17,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.063
+  },
+  {
+   "phase": "validation",
+   "detector": "rarity",
+   "budget": 100,
+   "recovered": 20,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.6666666666666666,
+   "coverage_given_match": 0.6666666666666666,
+   "macro_day_coverage": 0.6666666666666667,
+   "reference_windows": 29,
+   "recovered_windows": 20,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.125
+  }
+ ],
+ "episode_coverage": [
+  {
+   "phase": "test",
+   "detector": "behavior",
+   "budget": 10,
+   "recovered": 33,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.825,
+   "coverage_given_match": 0.825,
+   "macro_day_coverage": 0.7994505494505495,
+   "random_expected_recovered": 0.28,
+   "median_detection_delay_seconds": 1694,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 7
+  },
+  {
+   "phase": "test",
+   "detector": "behavior",
+   "budget": 50,
+   "recovered": 38,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.95,
+   "coverage_given_match": 0.95,
+   "macro_day_coverage": 0.945054945054945,
+   "random_expected_recovered": 1.399,
+   "median_detection_delay_seconds": 1419.0,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 9
+  },
+  {
+   "phase": "test",
+   "detector": "behavior",
+   "budget": 100,
+   "recovered": 38,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.95,
+   "coverage_given_match": 0.95,
+   "macro_day_coverage": 0.945054945054945,
+   "random_expected_recovered": 2.799,
+   "median_detection_delay_seconds": 1419.0,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 9
+  },
+  {
+   "phase": "test",
+   "detector": "fusion",
+   "budget": 10,
+   "recovered": 40,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "random_expected_recovered": 0.295,
+   "median_detection_delay_seconds": 1386.5,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 9
+  },
+  {
+   "phase": "test",
+   "detector": "fusion",
+   "budget": 50,
+   "recovered": 40,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "random_expected_recovered": 1.477,
+   "median_detection_delay_seconds": 1386.5,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 9
+  },
+  {
+   "phase": "test",
+   "detector": "fusion",
+   "budget": 100,
+   "recovered": 40,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "random_expected_recovered": 2.954,
+   "median_detection_delay_seconds": 1386.5,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 9
+  },
+  {
+   "phase": "test",
+   "detector": "graphsage",
+   "budget": 10,
+   "recovered": 17,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.425,
+   "coverage_given_match": 0.425,
+   "macro_day_coverage": 0.40934065934065933,
+   "random_expected_recovered": 0.292,
+   "median_detection_delay_seconds": 1499,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 3
+  },
+  {
+   "phase": "test",
+   "detector": "graphsage",
+   "budget": 50,
+   "recovered": 32,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.8,
+   "coverage_given_match": 0.8,
+   "macro_day_coverage": 0.7802197802197802,
+   "random_expected_recovered": 1.46,
+   "median_detection_delay_seconds": 1419.0,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "test",
+   "detector": "graphsage",
+   "budget": 100,
+   "recovered": 32,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.8,
+   "coverage_given_match": 0.8,
+   "macro_day_coverage": 0.7802197802197802,
+   "random_expected_recovered": 2.92,
+   "median_detection_delay_seconds": 1419.0,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "test",
+   "detector": "isolation_forest",
+   "budget": 10,
+   "recovered": 32,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.8,
+   "coverage_given_match": 0.8,
+   "macro_day_coverage": 0.7802197802197802,
+   "random_expected_recovered": 0.3,
+   "median_detection_delay_seconds": 1714.5,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "test",
+   "detector": "isolation_forest",
+   "budget": 50,
+   "recovered": 32,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.8,
+   "coverage_given_match": 0.8,
+   "macro_day_coverage": 0.7802197802197802,
+   "random_expected_recovered": 1.5,
+   "median_detection_delay_seconds": 1714.5,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "test",
+   "detector": "isolation_forest",
+   "budget": 100,
+   "recovered": 32,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.8,
+   "coverage_given_match": 0.8,
+   "macro_day_coverage": 0.7802197802197802,
+   "random_expected_recovered": 3.0,
+   "median_detection_delay_seconds": 1714.5,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "test",
+   "detector": "priority",
+   "budget": 10,
+   "recovered": 32,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.8,
+   "coverage_given_match": 0.8,
+   "macro_day_coverage": 0.7802197802197802,
+   "random_expected_recovered": 0.295,
+   "median_detection_delay_seconds": 1714.5,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "test",
+   "detector": "priority",
+   "budget": 50,
+   "recovered": 34,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.85,
+   "coverage_given_match": 0.85,
+   "macro_day_coverage": 0.8186813186813187,
+   "random_expected_recovered": 1.477,
+   "median_detection_delay_seconds": 1596.5,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 7
+  },
+  {
+   "phase": "test",
+   "detector": "priority",
+   "budget": 100,
+   "recovered": 34,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.85,
+   "coverage_given_match": 0.85,
+   "macro_day_coverage": 0.8186813186813187,
+   "random_expected_recovered": 2.954,
+   "median_detection_delay_seconds": 1596.5,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 7
+  },
+  {
+   "phase": "test",
+   "detector": "rarity",
+   "budget": 10,
+   "recovered": 36,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.9,
+   "coverage_given_match": 0.9,
+   "macro_day_coverage": 0.9230769230769231,
+   "random_expected_recovered": 0.308,
+   "median_detection_delay_seconds": 1383.0,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 7
+  },
+  {
+   "phase": "test",
+   "detector": "rarity",
+   "budget": 50,
+   "recovered": 37,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.925,
+   "coverage_given_match": 0.925,
+   "macro_day_coverage": 0.9423076923076923,
+   "random_expected_recovered": 1.542,
+   "median_detection_delay_seconds": 1381,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 8
+  },
+  {
+   "phase": "test",
+   "detector": "rarity",
+   "budget": 100,
+   "recovered": 37,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.925,
+   "coverage_given_match": 0.925,
+   "macro_day_coverage": 0.9423076923076923,
+   "random_expected_recovered": 3.084,
+   "median_detection_delay_seconds": 1381,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 8
+  },
+  {
+   "phase": "validation",
+   "detector": "behavior",
+   "budget": 10,
+   "recovered": 25,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8333333333333334,
+   "coverage_given_match": 0.8333333333333334,
+   "macro_day_coverage": 0.8333333333333333,
+   "random_expected_recovered": 0.277,
+   "median_detection_delay_seconds": 2112,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 5
+  },
+  {
+   "phase": "validation",
+   "detector": "behavior",
+   "budget": 50,
+   "recovered": 29,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.9666666666666667,
+   "coverage_given_match": 0.9666666666666667,
+   "macro_day_coverage": 0.9666666666666667,
+   "random_expected_recovered": 1.383,
+   "median_detection_delay_seconds": 2055,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "validation",
+   "detector": "behavior",
+   "budget": 100,
+   "recovered": 29,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.9666666666666667,
+   "coverage_given_match": 0.9666666666666667,
+   "macro_day_coverage": 0.9666666666666667,
+   "random_expected_recovered": 2.766,
+   "median_detection_delay_seconds": 2055,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "validation",
+   "detector": "fusion",
+   "budget": 10,
+   "recovered": 30,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "random_expected_recovered": 0.297,
+   "median_detection_delay_seconds": 2049.5,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "validation",
+   "detector": "fusion",
+   "budget": 50,
+   "recovered": 30,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "random_expected_recovered": 1.487,
+   "median_detection_delay_seconds": 2049.5,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "validation",
+   "detector": "fusion",
+   "budget": 100,
+   "recovered": 30,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "random_expected_recovered": 2.973,
+   "median_detection_delay_seconds": 2049.5,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 6
+  },
+  {
+   "phase": "validation",
+   "detector": "graphsage",
+   "budget": 10,
+   "recovered": 24,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8,
+   "coverage_given_match": 0.8,
+   "macro_day_coverage": 0.8,
+   "random_expected_recovered": 0.295,
+   "median_detection_delay_seconds": 2131.5,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 4
+  },
+  {
+   "phase": "validation",
+   "detector": "graphsage",
+   "budget": 50,
+   "recovered": 24,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8,
+   "coverage_given_match": 0.8,
+   "macro_day_coverage": 0.8,
+   "random_expected_recovered": 1.473,
+   "median_detection_delay_seconds": 2131.5,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 4
+  },
+  {
+   "phase": "validation",
+   "detector": "graphsage",
+   "budget": 100,
+   "recovered": 24,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8,
+   "coverage_given_match": 0.8,
+   "macro_day_coverage": 0.8,
+   "random_expected_recovered": 2.946,
+   "median_detection_delay_seconds": 2131.5,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 4
+  },
+  {
+   "phase": "validation",
+   "detector": "isolation_forest",
+   "budget": 10,
+   "recovered": 26,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8666666666666667,
+   "coverage_given_match": 0.8666666666666667,
+   "macro_day_coverage": 0.8666666666666667,
+   "random_expected_recovered": 0.302,
+   "median_detection_delay_seconds": 2087.0,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 5
+  },
+  {
+   "phase": "validation",
+   "detector": "isolation_forest",
+   "budget": 50,
+   "recovered": 26,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8666666666666667,
+   "coverage_given_match": 0.8666666666666667,
+   "macro_day_coverage": 0.8666666666666667,
+   "random_expected_recovered": 1.512,
+   "median_detection_delay_seconds": 2087.0,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 5
+  },
+  {
+   "phase": "validation",
+   "detector": "isolation_forest",
+   "budget": 100,
+   "recovered": 26,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8666666666666667,
+   "coverage_given_match": 0.8666666666666667,
+   "macro_day_coverage": 0.8666666666666667,
+   "random_expected_recovered": 3.025,
+   "median_detection_delay_seconds": 2087.0,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 5
+  },
+  {
+   "phase": "validation",
+   "detector": "priority",
+   "budget": 10,
+   "recovered": 13,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.43333333333333335,
+   "coverage_given_match": 0.43333333333333335,
+   "macro_day_coverage": 0.43333333333333335,
+   "random_expected_recovered": 0.297,
+   "median_detection_delay_seconds": 2206,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 2
+  },
+  {
+   "phase": "validation",
+   "detector": "priority",
+   "budget": 50,
+   "recovered": 26,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8666666666666667,
+   "coverage_given_match": 0.8666666666666667,
+   "macro_day_coverage": 0.8666666666666667,
+   "random_expected_recovered": 1.487,
+   "median_detection_delay_seconds": 2087.0,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 5
+  },
+  {
+   "phase": "validation",
+   "detector": "priority",
+   "budget": 100,
+   "recovered": 26,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8666666666666667,
+   "coverage_given_match": 0.8666666666666667,
+   "macro_day_coverage": 0.8666666666666667,
+   "random_expected_recovered": 2.973,
+   "median_detection_delay_seconds": 2087.0,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 5
+  },
+  {
+   "phase": "validation",
+   "detector": "rarity",
+   "budget": 10,
+   "recovered": 26,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8666666666666667,
+   "coverage_given_match": 0.8666666666666667,
+   "macro_day_coverage": 0.8666666666666667,
+   "random_expected_recovered": 0.308,
+   "median_detection_delay_seconds": 2087.0,
+   "reviewed_episodes": 20,
+   "recovered_episodes": 5
+  },
+  {
+   "phase": "validation",
+   "detector": "rarity",
+   "budget": 50,
+   "recovered": 26,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 0.8666666666666667,
+   "coverage_given_match": 0.8666666666666667,
+   "macro_day_coverage": 0.8666666666666667,
+   "random_expected_recovered": 1.542,
+   "median_detection_delay_seconds": 2087.0,
+   "reviewed_episodes": 100,
+   "recovered_episodes": 5
+  },
+  {
+   "phase": "validation",
+   "detector": "rarity",
+   "budget": 100,
+   "recovered": 30,
+   "reference_keys": 30,
+   "matched_keys": 30,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "random_expected_recovered": 3.084,
+   "median_detection_delay_seconds": 2049.5,
+   "reviewed_episodes": 200,
+   "recovered_episodes": 6
+  }
+ ],
+ "episodes": 30723,
+ "episode_workload": [
+  {
+   "detector": "behavior",
+   "episodes": 5436,
+   "windows": 7050
+  },
+  {
+   "detector": "fusion",
+   "episodes": 5096,
+   "windows": 7050
+  },
+  {
+   "detector": "graphsage",
+   "episodes": 5155,
+   "windows": 7050
+  },
+  {
+   "detector": "isolation_forest",
+   "episodes": 5043,
+   "windows": 7050
+  },
+  {
+   "detector": "priority",
+   "episodes": 5096,
+   "windows": 7050
+  },
+  {
+   "detector": "rarity",
+   "episodes": 4897,
+   "windows": 7050
+  }
+ ],
+ "fusion_ablations": [],
+ "benchmark": {
+  "budget": 50,
+  "preferred_detector": "fusion",
+  "status": "higher_observed_coverage",
+  "selection": "validation"
+ },
+ "calibration": {
+  "bins": 1024,
+  "min_windows": 128,
+  "frozen_at": 734404,
+  "observations": {
+   "isolation": 3363,
+   "graph": 3363,
+   "behavior": 3363
+  }
+ },
+ "daily_ranking": [
+  {
+   "day": 7,
+   "phase": "validation",
+   "detector": "rarity",
+   "candidate_windows": 2355,
+   "recovered_by_budget": {
+    "10": 5,
+    "50": 6,
+    "100": 7
+   },
+   "recovered_windows_by_budget": {
+    "10": 5,
+    "50": 6,
+    "100": 7
+   }
+  },
+  {
+   "day": 7,
+   "phase": "validation",
+   "detector": "behavior",
+   "candidate_windows": 2355,
+   "recovered_by_budget": {
+    "10": 6,
+    "50": 11,
+    "100": 11
+   },
+   "recovered_windows_by_budget": {
+    "10": 6,
+    "50": 10,
+    "100": 10
+   }
+  },
+  {
+   "day": 7,
+   "phase": "validation",
+   "detector": "isolation_forest",
+   "candidate_windows": 2355,
+   "recovered_by_budget": {
+    "10": 3,
+    "50": 4,
+    "100": 5
+   },
+   "recovered_windows_by_budget": {
+    "10": 3,
+    "50": 4,
+    "100": 5
+   }
+  },
+  {
+   "day": 7,
+   "phase": "validation",
+   "detector": "graphsage",
+   "candidate_windows": 2355,
+   "recovered_by_budget": {
+    "10": 2,
+    "50": 4,
+    "100": 5
+   },
+   "recovered_windows_by_budget": {
+    "10": 2,
+    "50": 4,
+    "100": 5
+   }
+  },
+  {
+   "day": 7,
+   "phase": "validation",
+   "detector": "priority",
+   "candidate_windows": 2355,
+   "recovered_by_budget": {
+    "10": 0,
+    "50": 8,
+    "100": 10
+   },
+   "recovered_windows_by_budget": {
+    "10": 0,
+    "50": 8,
+    "100": 9
+   }
+  },
+  {
+   "day": 7,
+   "phase": "validation",
+   "detector": "fusion",
+   "candidate_windows": 2355,
+   "recovered_by_budget": {
+    "10": 11,
+    "50": 15,
+    "100": 15
+   },
+   "recovered_windows_by_budget": {
+    "10": 10,
+    "50": 14,
+    "100": 14
+   }
+  },
+  {
+   "day": 8,
+   "phase": "validation",
+   "detector": "rarity",
+   "candidate_windows": 1008,
+   "recovered_by_budget": {
+    "10": 9,
+    "50": 11,
+    "100": 13
+   },
+   "recovered_windows_by_budget": {
+    "10": 9,
+    "50": 11,
+    "100": 13
+   }
+  },
+  {
+   "day": 8,
+   "phase": "validation",
+   "detector": "behavior",
+   "candidate_windows": 1008,
+   "recovered_by_budget": {
+    "10": 9,
+    "50": 12,
+    "100": 12
+   },
+   "recovered_windows_by_budget": {
+    "10": 9,
+    "50": 12,
+    "100": 12
+   }
+  },
+  {
+   "day": 8,
+   "phase": "validation",
+   "detector": "isolation_forest",
+   "candidate_windows": 1008,
+   "recovered_by_budget": {
+    "10": 6,
+    "50": 11,
+    "100": 11
+   },
+   "recovered_windows_by_budget": {
+    "10": 6,
+    "50": 11,
+    "100": 11
+   }
+  },
+  {
+   "day": 8,
+   "phase": "validation",
+   "detector": "graphsage",
+   "candidate_windows": 1008,
+   "recovered_by_budget": {
+    "10": 8,
+    "50": 10,
+    "100": 13
+   },
+   "recovered_windows_by_budget": {
+    "10": 8,
+    "50": 10,
+    "100": 13
+   }
+  },
+  {
+   "day": 8,
+   "phase": "validation",
+   "detector": "priority",
+   "candidate_windows": 1008,
+   "recovered_by_budget": {
+    "10": 10,
+    "50": 14,
+    "100": 15
+   },
+   "recovered_windows_by_budget": {
+    "10": 10,
+    "50": 14,
+    "100": 15
+   }
+  },
+  {
+   "day": 8,
+   "phase": "validation",
+   "detector": "fusion",
+   "candidate_windows": 1008,
+   "recovered_by_budget": {
+    "10": 10,
+    "50": 15,
+    "100": 15
+   },
+   "recovered_windows_by_budget": {
+    "10": 10,
+    "50": 15,
+    "100": 15
+   }
+  },
+  {
+   "day": 8,
+   "phase": "test",
+   "detector": "rarity",
+   "candidate_windows": 1317,
+   "recovered_by_budget": {
+    "10": 5,
+    "50": 9,
+    "100": 10
+   },
+   "recovered_windows_by_budget": {
+    "10": 5,
+    "50": 8,
+    "100": 9
+   }
+  },
+  {
+   "day": 8,
+   "phase": "test",
+   "detector": "behavior",
+   "candidate_windows": 1317,
+   "recovered_by_budget": {
+    "10": 6,
+    "50": 10,
+    "100": 10
+   },
+   "recovered_windows_by_budget": {
+    "10": 6,
+    "50": 9,
+    "100": 9
+   }
+  },
+  {
+   "day": 8,
+   "phase": "test",
+   "detector": "isolation_forest",
+   "candidate_windows": 1317,
+   "recovered_by_budget": {
+    "10": 6,
+    "50": 6,
+    "100": 7
+   },
+   "recovered_windows_by_budget": {
+    "10": 5,
+    "50": 5,
+    "100": 6
+   }
+  },
+  {
+   "day": 8,
+   "phase": "test",
+   "detector": "graphsage",
+   "candidate_windows": 1317,
+   "recovered_by_budget": {
+    "10": 4,
+    "50": 4,
+    "100": 6
+   },
+   "recovered_windows_by_budget": {
+    "10": 4,
+    "50": 4,
+    "100": 6
+   }
+  },
+  {
+   "day": 8,
+   "phase": "test",
+   "detector": "priority",
+   "candidate_windows": 1317,
+   "recovered_by_budget": {
+    "10": 8,
+    "50": 10,
+    "100": 10
+   },
+   "recovered_windows_by_budget": {
+    "10": 7,
+    "50": 9,
+    "100": 9
+   }
+  },
+  {
+   "day": 8,
+   "phase": "test",
+   "detector": "fusion",
+   "candidate_windows": 1317,
+   "recovered_by_budget": {
+    "10": 10,
+    "50": 14,
+    "100": 14
+   },
+   "recovered_windows_by_budget": {
+    "10": 9,
+    "50": 12,
+    "100": 12
+   }
+  },
+  {
+   "day": 9,
+   "phase": "test",
+   "detector": "rarity",
+   "candidate_windows": 2370,
+   "recovered_by_budget": {
+    "10": 7,
+    "50": 15,
+    "100": 19
+   },
+   "recovered_windows_by_budget": {
+    "10": 7,
+    "50": 13,
+    "100": 17
+   }
+  },
+  {
+   "day": 9,
+   "phase": "test",
+   "detector": "behavior",
+   "candidate_windows": 2370,
+   "recovered_by_budget": {
+    "10": 11,
+    "50": 20,
+    "100": 20
+   },
+   "recovered_windows_by_budget": {
+    "10": 10,
+    "50": 18,
+    "100": 18
+   }
+  },
+  {
+   "day": 9,
+   "phase": "test",
+   "detector": "isolation_forest",
+   "candidate_windows": 2370,
+   "recovered_by_budget": {
+    "10": 11,
+    "50": 12,
+    "100": 12
+   },
+   "recovered_windows_by_budget": {
+    "10": 9,
+    "50": 10,
+    "100": 10
+   }
+  },
+  {
+   "day": 9,
+   "phase": "test",
+   "detector": "graphsage",
+   "candidate_windows": 2370,
+   "recovered_by_budget": {
+    "10": 6,
+    "50": 11,
+    "100": 15
+   },
+   "recovered_windows_by_budget": {
+    "10": 5,
+    "50": 10,
+    "100": 14
+   }
+  },
+  {
+   "day": 9,
+   "phase": "test",
+   "detector": "priority",
+   "candidate_windows": 2370,
+   "recovered_by_budget": {
+    "10": 10,
+    "50": 17,
+    "100": 20
+   },
+   "recovered_windows_by_budget": {
+    "10": 8,
+    "50": 15,
+    "100": 18
+   }
+  },
+  {
+   "day": 9,
+   "phase": "test",
+   "detector": "fusion",
+   "candidate_windows": 2370,
+   "recovered_by_budget": {
+    "10": 11,
+    "50": 26,
+    "100": 26
+   },
+   "recovered_windows_by_budget": {
+    "10": 9,
+    "50": 24,
+    "100": 24
+   }
+  }
+ ],
+ "operating_threshold": -0.7833277506358602,
+ "operating_replay": [
+  {
+   "phase": "test",
+   "day": 8,
+   "emitted": 28,
+   "recovered": 14
+  },
+  {
+   "phase": "test",
+   "day": 9,
+   "emitted": 70,
+   "recovered": 26
+  }
+ ],
+ "robustness": [
+  {
+   "phase": "test",
+   "detector": "dns_outage",
+   "budget": 10,
+   "recovered": 21,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.525,
+   "coverage_given_match": 0.525,
+   "macro_day_coverage": 0.5686813186813187,
+   "reference_windows": 36,
+   "recovered_windows": 18,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.216,
+   "scenario": "dns_outage",
+   "control_recovered": 21,
+   "coverage_delta": 0.0
+  },
+  {
+   "phase": "test",
+   "detector": "dns_outage",
+   "budget": 50,
+   "recovered": 40,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "reference_windows": 36,
+   "recovered_windows": 36,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.08,
+   "scenario": "dns_outage",
+   "control_recovered": 40,
+   "coverage_delta": 0.0
+  },
+  {
+   "phase": "test",
+   "detector": "dns_outage",
+   "budget": 100,
+   "recovered": 40,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "reference_windows": 36,
+   "recovered_windows": 36,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.16,
+   "scenario": "dns_outage",
+   "control_recovered": 40,
+   "coverage_delta": 0.0
+  },
+  {
+   "phase": "test",
+   "detector": "flow_volume_noise_20",
+   "budget": 10,
+   "recovered": 21,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.525,
+   "coverage_given_match": 0.525,
+   "macro_day_coverage": 0.5686813186813187,
+   "reference_windows": 36,
+   "recovered_windows": 18,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.216,
+   "scenario": "flow_volume_noise_20",
+   "control_recovered": 21,
+   "coverage_delta": 0.0
+  },
+  {
+   "phase": "test",
+   "detector": "flow_volume_noise_20",
+   "budget": 50,
+   "recovered": 40,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "reference_windows": 36,
+   "recovered_windows": 36,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.08,
+   "scenario": "flow_volume_noise_20",
+   "control_recovered": 40,
+   "coverage_delta": 0.0
+  },
+  {
+   "phase": "test",
+   "detector": "flow_volume_noise_20",
+   "budget": 100,
+   "recovered": 40,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 1.0,
+   "coverage_given_match": 1.0,
+   "macro_day_coverage": 1.0,
+   "reference_windows": 36,
+   "recovered_windows": 36,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.16,
+   "scenario": "flow_volume_noise_20",
+   "control_recovered": 40,
+   "coverage_delta": 0.0
+  },
+  {
+   "phase": "test",
+   "detector": "process_outage",
+   "budget": 10,
+   "recovered": 21,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.525,
+   "coverage_given_match": 0.525,
+   "macro_day_coverage": 0.5686813186813187,
+   "reference_windows": 36,
+   "recovered_windows": 19,
+   "reviewed_windows": 20,
+   "random_expected_recovered": 0.216,
+   "scenario": "process_outage",
+   "control_recovered": 21,
+   "coverage_delta": 0.0
+  },
+  {
+   "phase": "test",
+   "detector": "process_outage",
+   "budget": 50,
+   "recovered": 30,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.75,
+   "coverage_given_match": 0.75,
+   "macro_day_coverage": 0.7417582417582418,
+   "reference_windows": 36,
+   "recovered_windows": 27,
+   "reviewed_windows": 100,
+   "random_expected_recovered": 1.08,
+   "scenario": "process_outage",
+   "control_recovered": 40,
+   "coverage_delta": -0.25
+  },
+  {
+   "phase": "test",
+   "detector": "process_outage",
+   "budget": 100,
+   "recovered": 30,
+   "reference_keys": 40,
+   "matched_keys": 40,
+   "coverage": 0.75,
+   "coverage_given_match": 0.75,
+   "macro_day_coverage": 0.7417582417582418,
+   "reference_windows": 36,
+   "recovered_windows": 27,
+   "reviewed_windows": 200,
+   "random_expected_recovered": 2.16,
+   "scenario": "process_outage",
+   "control_recovered": 40,
+   "coverage_delta": -0.25
+  }
+ ],
+ "robustness_scope": "frozen_fusion_window_features"
+}

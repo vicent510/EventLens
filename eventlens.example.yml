@@ -1,0 +1,35 @@
+# Copy to eventlens.yml (ignored by git) or pass it with --config.
+# Every key is optional: missing keys keep their factory defaults.
+
+dataset:
+  mode: local                 # auto | local | lanl
+  root: ./my-data             # relative paths are resolved from this file
+  timestamp_format: iso8601   # relative_seconds | unix_seconds | unix_milliseconds | iso8601
+  timezone: Europe/Madrid     # required for ISO 8601 timestamps without an offset
+  files:
+    auth: logons.tsv.gz       # only authentication is mandatory
+    labels: known_bad.csv     # optional: positive (time, account, source, destination) keys
+  formats:
+    auth:
+      columns:                # EventLens field: header name in your export
+        time: EventTime
+        source_account: TargetUserName
+        source_host: WorkstationName
+        destination_host: Computer
+      extra: [LogonId]        # kept for the triage panel, not used by the models
+      features: [RiskScore]   # numeric columns added to the Isolation Forest vector
+
+pipeline:
+  profile: standard           # standard | research (adds fusion ablations and stress tests)
+  seed: 2026
+  trees: 128                  # Isolation Forest trees
+  sample_size: 256            # Isolation Forest sub-sample (psi)
+  reservoir_size: 4096        # training reservoir per model
+  fusion_min_positives: 20    # labelled windows needed to train the fusion booster
+  boosting_rounds: 40
+
+alerts:
+  daily_review_budgets: [10, 50, 100]
+
+artifacts:
+  root: ./artifacts

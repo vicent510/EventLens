@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EventLens | Triage</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="/">Event<span>Lens</span></a>
+    <label class="run-field">Run <select id="run"></select></label>
+  </header>
+  <main>
+    <section class="summary">
+      <div>
+        <h1>Triage queue</h1>
+        <p id="subtitle"></p>
+      </div>
+      <dl class="stats">
+        <div><dt>Authentications</dt><dd id="total">—</dd></div>
+        <div><dt>Matched labels</dt><dd id="labels">—</dd></div>
+        <div><dt>Detectors</dt><dd id="detectors">—</dd></div>
+      </dl>
+    </section>
+    <div id="status" role="status"></div>
+    <details class="evaluation">
+      <summary>Run evaluation (test period)</summary>
+      <div id="evaluation"></div>
+    </details>
+    <div class="workspace">
+      <section class="queue" aria-label="Alerts">
+        <div class="filters">
+          <label>Unit <select id="view">
+            <option value="episodes">Episodes</option><option value="windows">Windows</option>
+            <option value="sample">Review sample</option>
+          </select></label>
+          <label>Detector <select id="detector"></select></label>
+          <label>Period <select id="phase">
+            <option value="">All</option><option value="validation">Validation</option>
+            <option value="test">Test</option><option value="stability">Stability</option>
+          </select></label>
+          <label>State <select id="state">
+            <option value="">All</option><option value="new">New</option>
+            <option value="reviewing">Reviewing</option><option value="escalated">Escalated</option>
+            <option value="closed">Closed</option>
+          </select></label>
+          <label class="search">Host or account <input id="host" type="search" placeholder="Search"></label>
+        </div>
+        <div class="scroll"><table>
+          <thead><tr><th>Rank</th><th>Destination</th><th>Day</th><th>State</th></tr></thead>
+          <tbody id="alerts"></tbody>
+        </table></div>
+        <p id="review-summary"></p>
+        <div class="pager">
+          <button id="prev" type="button">Previous</button><span id="pagination"></span>
+          <button id="next" type="button">Next</button><a id="export" href="#">CSV</a>
+        </div>
+      </section>
+      <aside class="detail" aria-label="Alert detail" id="detail">
+        <h2>Alert detail</h2>
+        <p>Select a destination in the queue to see its evidence.</p>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

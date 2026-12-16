@@ -1,0 +1,22 @@
+# Reproduces the published LANL benchmark (docs/results.md).
+#   python main.py --config configs/lanl-day7-8.yml --no-serve
+#
+# Days 7-8 of the LANL 2015 release (relative seconds). The red team is active on day 8, so
+# base models learn from ~31 h of history, the fusion model is fitted on out-of-sample windows
+# of day 8 09:00-17:00, validated on 17:00-20:00 and tested, frozen, on 20:00-24:00.
+# Paths are resolved from this file's folder.
+dataset:
+  mode: lanl
+  root: ../datasets
+  ordered: true                  # LANL files are time-ordered: skip the prefix quickly
+pipeline:
+  profile: research              # adds fusion ablations and extra stress tests
+  interval: [604801, 777601]     # [day 7 00:00, day 9 00:00)
+  cutoffs:
+    fit_start: 612001            # day 7 02:00 (2 h warm-up)
+    fusion_start: 723601         # day 8 09:00 base models I
+    fusion_second: 738001        # day 8 13:00 base models II
+    validation_start: 752401     # day 8 17:00 base models III, fusion fitted
+    test_start: 763201           # day 8 20:00 frozen test until day 9 00:00
+artifacts:
+  root: ../artifacts
